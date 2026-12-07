@@ -1,8 +1,8 @@
 {
-  "name": "pi-rex-agents",
-  "version": "0.1.0",
+  "name": "agent-config",
+  "version": "0.2.0",
   "private": true,
-  "description": "Pi subagents that run as real pi sessions in Rex tabs, organised by workstream.",
+  "description": "Personal agent config: pi extensions, skills, and global instructions.",
   "license": "MIT",
   "type": "module",
   "keywords": [
@@ -10,7 +10,10 @@
   ],
   "pi": {
     "extensions": [
-      "./src/index.ts"
+      "./extensions/rex-agents/src/index.ts"
+    ],
+    "skills": [
+      "./skills"
     ]
   }
 }
